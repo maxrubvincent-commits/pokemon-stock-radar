@@ -1,0 +1,18 @@
+{
+  "search_terms": [
+    "Pokemon Ultra Premium Collection",
+    "Pokemon UPC",
+    "Pokemon ETB",
+    "Pokemon display booster",
+    "Pokemon coffret",
+    "Pokemon booster",
+    "Pokemon cartes"
+  ],
+  "regions_to_check_manually": [
+    "Marseille",
+    "Aix-en-Provence",
+    "Vitrolles",
+    "Paris - tous les magasins Fnac"
+  ],
+  "schedule_note": "GitHub Actions runs hourly. Product discovery only; store-level stock is not yet verified by this starter."
+}
